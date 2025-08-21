@@ -1,0 +1,122 @@
+.fullheight-hero {
+    height: 100vh;
+    position: relative;
+}
+
+.notification {
+    background-color: rgb(10, 10, 11);
+    color: white;
+}
+
+.input {
+    background-color: rgb(24, 26, 27);
+    border-color: gray;
+    color: white;
+}
+
+.label {
+    color: white;
+}
+
+.fas {
+    color: #009fff;
+}
+
+.fa-trash {
+    color: red;
+}
+
+.card {
+    border-radius: 30px;
+    padding-bottom: 10px;
+    background-color: rgb(70, 70, 70);
+    color: white;
+}
+
+.signupError, .loginError, .summarizeError {
+    display: none;
+    color: red;
+}
+
+#notesSection {
+    width: 95%;
+    margin: 0 auto;
+    padding-bottom: 10px;
+}
+
+#note {
+    background-color: Transparent;
+    border-color: lightgray;
+}
+
+#attachNoteButton {
+    background-color: Transparent;
+    color: lightgray;
+    border-color: lightgray;
+}
+
+#saveButton {
+    background-color: Transparent;
+    color: #009fff;
+    border-color: #009fff;
+}
+
+#bars {
+    color: #009fff;
+}
+
+#redirSignupButton, #redirLoginButton, #logoutButton, #deleteAccountButton {
+    background-color: rgb(24, 26, 27);
+    border-color: black;
+    color: white;
+}
+
+#redirGithubButton {
+    background-color: Transparent;
+    border-color: #009fff;
+    color: white;
+}
+
+#signupButton, #loginButton, #summarizeButton {
+    background-color: #009fff;
+    border-color: #009fff;
+    color: white;
+}
+
+#secondaryButtons {
+    padding-top: 1rem;
+}
+
+#userSummaries, #privateSummaries {
+    background-color: black;
+    border-color: white;
+    color: white;
+}
+
+#title, #content {
+    color: white;
+}
+
+#source {
+    color: #009fff;
+}
+
+#saveSmmryButton {
+    background-color: Transparent;
+    border-color: Transparent;
+    color: #009fff;
+}
+
+#blink {
+    color: #009fff;
+}
+
+::placeholder {
+    color: lightgray !important;
+}
+
+#tldr h1 {
+    color: white;
+    text-align: left;
+    margin-left: 50%;
+}
